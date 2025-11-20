@@ -1,0 +1,338 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: black;
+  overflow: hidden;
+}
+.container {
+  font-size: 7px;
+  width: 40em;
+  height: 40em;
+  position: relative;
+}
+img{
+  height: 125%;
+  width: 125%;
+}
+.sun {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: 15em;
+  left: 15em;
+  width: 10em;
+  height: 10em;
+  border-radius: 50%;
+  box-shadow: 0 0 3em rgb(255, 128, 0);
+  animation: radiation 9s infinite ease-in-out, rotation 50s infinite linear; 
+  z-index: 10;
+  cursor: pointer;
+  background-color: white;
+}
+
+.mercury,
+.venus,
+.earth,
+.moon,
+.mars,
+.jupiter,
+.saturn,
+.uranus,
+.neptune,
+.pluto {
+  position: absolute;
+  border-style: solid;
+  border-color: white transparent transparent transparent;
+  border-width: 0.1em 0.1em 0 0;
+  border-radius: 50%;
+}
+
+.mercury {
+  top: 12.5em;
+  left: 12.5em;
+  width: 15em;
+  height: 15em;
+  animation: orbit 2.4s linear infinite;
+  z-index: 9;
+}
+.venus {
+  top: 10em;
+  left: 10em;
+  width: 20em;
+  height: 20em;
+  animation: orbit 5.27s linear infinite;
+  z-index: 8;
+}
+.earth {
+  top: 5em;
+  left: 5em;
+  width: 30em;
+  height: 30em; 
+  animation: orbit 8.5s linear infinite; 
+  z-index: 7;  
+}
+.moon {
+  top: 2em;
+  right: -1em;
+  width: 7em;
+  height: 7em; 
+  animation: orbit 0.9s linear infinite;
+  z-index: 6;
+}
+.mars {
+  top: -2em;
+  left: -2em;
+  width: 43em;
+  height: 43em; 
+  animation: orbit 10.5s linear infinite;
+  z-index: 5;
+}
+.jupiter {
+  top: -8em;
+  left: -8em;
+  width: 55em;
+  height: 55em; 
+  animation: orbit 37s linear infinite;
+  z-index: 4;
+}
+.saturn {
+  top: -17em;
+  left: -17em;
+  width: 75em;
+  height: 75em; 
+  animation: orbit 64s linear infinite;
+  z-index: 3;
+}
+.uranus {
+  top: -22em;
+  left: -22em;
+  width: 85em;
+  height: 85em; 
+  animation: orbit 120s linear infinite;
+  z-index: 2;
+}
+.neptune {
+  top: -27em;
+  left: -27em;
+  width: 95em;
+  height: 95em; 
+  animation: orbit 240s linear infinite;
+  z-index: 1;
+
+}
+.pluto {
+  top: -32em;
+  left: -32em;
+  width: 105em;
+  height: 105em;
+  animation: orbit 340s linear infinite;
+  z-index: 0;
+}
+
+.mercury:hover,
+.venus:hover,
+.earth:hover,
+.moon:hover,
+.mars:hover,
+.jupiter:hover,
+.saturn:hover,
+.uranus:hover,
+.neptune:hover,
+.pluto:hover{
+animation-play-state: paused;
+}
+
+.mercury:active,
+.venus:active,
+.earth:active,
+.moon:active,
+.mars:active,
+.jupiter:active,
+.saturn:active,
+.uranus:active,
+.neptune:active,
+.pluto:active
+{
+  z-index: 35;
+  animation-play-state: paused;
+}
+
+.mercuryimg,
+.venusimg,
+.earthimg,
+.moonimg,
+.marsimg,
+.jupiterimg,
+.saturnimg,
+.uranusimg,
+.neptuneimg,
+.plutoimg{
+  content: '';
+  position: absolute;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.mercuryimg {
+  top: 1.5em;
+  right: 0.8em;
+  width: 2em;
+  height: 2em;
+}
+
+.venusimg{
+  top: 2em;
+  right: 2em;
+  width: 2em;
+  height: 2em;
+}
+
+.earthimg{
+  top: 3em;
+  right: 0em;
+  width: 5em;
+  height: 5em;
+  z-index: 10;
+}
+
+.moonimg{
+  top: 0.2em;
+  right: 0.2em;
+  width: 1.6em;
+  height: 1.6em;
+}
+
+
+.marsimg{
+  top: 5em;
+  right: 4.4em;
+  width: 3em;
+  height: 3em;
+}
+
+.jupiterimg{
+  top: 6em;
+  right: 3em;
+  width: 7em;
+  height: 7em;
+}
+
+.saturnimg{
+  top: 9em;
+  right: 6.5em;
+  width: 7.5em;
+  height: 7.5em;
+}
+
+.uranusimg{
+  top: 12em;
+  right: 10em;
+  width: 3em;
+  height: 3em;
+}
+
+.neptuneimg{
+  top: 12em;
+  right: 13em;
+  width: 2.8em;
+  height: 2.8em;
+}
+
+.plutoimg{
+  top: 15em;
+  right: 14.4em;
+  width: 1.4em;
+  height: 1.4em;
+}
+
+.sun:active,
+.mercuryimg:active,
+.venusimg:active,
+.earthimg:active,
+.moonimg:active,
+.marsimg:active,
+.jupiterimg:active,
+.saturnimg:active,
+.uranusimg:active,
+.neptuneimg:active,
+.plutoimg:active{
+animation-play-state: paused;
+width: 50em;
+height: 50em;
+}
+
+.sun:active{
+  top: -5em;
+  left: -5em;
+}
+.mercuryimg:active{
+  top: -20em;
+  left: -10em;
+}
+.venusimg:active{
+  top: -20em;
+  left: -10em;
+}
+.earthimg:active{
+  top: -20em;
+  left: 5em;
+}
+.moonimg:active{
+  top: -20em;
+  left: -20em;
+}
+.marsimg:active{
+  top: -20em;
+  left: 10em;
+}
+.jupiterimg:active{
+  top: -15em;
+  left: 24em;
+}
+.saturnimg:active{
+  top: -10em;
+  left: 40em; 
+}
+.uranusimg:active{
+  top: -10em;
+  left: 45em; 
+}
+.neptuneimg:active{
+  top: -10em;
+  left: 55em;
+}
+.plutoimg:active{
+  top: -10em;
+  left: 65em;
+}
+
+@keyframes orbit {
+  to {
+      transform: rotate(360deg);
+  }
+}
+
+@keyframes radiation {
+  0% {
+    box-shadow: 0 0 15px 5px rgba(255, 204, 0, 0.8);
+  }
+  50% {
+    box-shadow: 0 0 40px 20px rgba(255, 85, 0, 0.6);
+  }
+  100% {
+    box-shadow: 0 0 15px 5px rgba(255, 204, 0, 0.8);
+  }
+}
+
+@keyframes rotation {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg); /* Rotação completa */
+  }
+}
